@@ -36,6 +36,8 @@ A community platform for reinforcement learning — think HuggingFace's model hu
 
 The goal: lower the barrier to RL experimentation the same way HuggingFace lowered the barrier to sharing models.
 
+> 🌱 Gained inbound interest from **Cerberus Ventures** (seed-stage deeptech VC), who reached out after discovering the project organically on Reddit.
+
 ### [FactorizedAttention](https://github.com/Kim-Ai-gpu/FactorizedAttention)
 PyTorch implementation of Factorized Attention mechanisms, derived from the P/S/W decomposition framework.
 
