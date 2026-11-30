@@ -1,54 +1,49 @@
-# Hi there, I'm YoungSeong Kim
-**Independent AI Researcher & Builder**
+# Hi, I'm Youngseong Kim
 
-## About Me
-I'm an independent researcher who believes that the most valuable contributions in AI come from building principled theoretical frameworks — ones that don't just explain existing phenomena, but actively guide the design of new methods. My work sits at the intersection of theory and methodology: I care as much about *why* something works as *how* to make it work better.
+Independent AI researcher and builder.
 
-The same philosophy carries into how I build. I'm not interested in shipping yet another wrapper or fine-tuned model — I look for the gaps that others treat as given, and build from there. That's what led to Agenlus: while most ML tooling orbits around LLMs and supervised learning, RL remained oddly underserved as a community. Interesting RL environments like MineRL have historically demanded enormous compute and setup overhead just to get started. Agenlus flips that: simple rules, expressive environments, and everything runs in the browser — no cluster required.
+## About
+
+I like building theory that does more than explain results. A good framework should tell you how to design the next method. I care about why something works as much as how to make it work better.
+
+I build the same way. Instead of another wrapper or fine-tuned model, I look for gaps that others take for granted. That is how Agenlus started: ML tooling is mostly built around LLMs and supervised learning, while RL has been left behind. Interesting RL environments like MineRL need a lot of compute and setup just to begin. Agenlus keeps the rules simple and runs everything in the browser, with no cluster needed.
 
 ## Research
 
-### [Window is Everything (2025)](https://zenodo.org/records/17103133)
-> 17K+ views · 4K+ downloads · Hacker News Front Page (Sep 2025)
+**[A Language Model Architecture Whose Initial Weights an LLM Can Write as Code](https://www.preprints.org/manuscript/202611.3172) (2026)**
+An LLM writes the program that fills 97% of a language model's stored weights with corpus statistics. [Project page](https://weights-as-code.pages.dev/) · [Code](https://github.com/Kim-Ai-gpu/wtable-lm)
 
-A unified theory of neural operations that decomposes any operation into three orthogonal components:
+**[Mix Your Base and RLVR Weights: A Training-Free Knob for Diversity](https://www.preprints.org/manuscript/202611.2034) (2026)**
+Mixing base and RL-trained weights trades pass@1 for pass@k with no training. [Code](https://github.com/Kim-Ai-gpu/rlvr-interp-passk)
 
-- **Path (P)**: Defines operational locality — what the operation "sees"
-- **Shape (S)**: Encodes geometric structure and symmetry — how it sees
-- **Weight (W)**: Determines feature importance — what it emphasizes
+**[Window is Everything](https://zenodo.org/records/17103133) (2025)**
+17K+ views, 4K+ downloads, Hacker News front page (Sep 2025).
+A unified theory that splits any neural operation into three parts:
+- **Path (P):** what the operation sees
+- **Shape (S):** how it sees, through geometry and symmetry
+- **Weight (W):** what it emphasizes
 
-**Key Contributions:**
-- **Principle of Structural Alignment**: Optimal generalization arises when the structure of an operation matches the structure of the data
-- **Information Bottleneck Connection**: Formal grounding of the framework in information theory
-- **Complexity Dichotomy**: Distinguishes static capacity from adaptive regularization across operation types
-- **Generative Framework**: A systematic pathway from observed data properties to principled architecture design
+Main ideas: generalization is best when the structure of an operation matches the structure of the data, the framework connects to the information bottleneck, and it gives a step-by-step way to go from data properties to architecture design.
 
 ## Projects
 
-### [Agenlus](https://agenlus.com)
-A community platform for reinforcement learning — think HuggingFace's model hub, but built around RL environments and agents.
+**[Agenlus](https://agenlus.com)**
+A community platform for reinforcement learning, like the Hugging Face hub but for RL environments and agents.
+- Train RL agents in the browser with WebGPU and Pyodide, no install needed
+- Write, test and publish Gymnasium environments in a browser IDE
+- Leaderboards and model sharing
+- Fully serverless on Cloudflare Workers
 
-**Core features:**
-- Browser-based RL training via **WebGPU + Pyodide** — no install, no setup, just train
-- **Env Builder IDE**: write, test, and publish custom Gymnasium environments directly in the browser
-- **Leaderboards** and model sharing across the community
-- Fully serverless architecture on **Cloudflare Workers**
+Cerberus Ventures, a seed-stage deep-tech VC, reached out after finding the project on Reddit.
 
-The goal: lower the barrier to RL experimentation the same way HuggingFace lowered the barrier to sharing models.
+**[FactorizedAttention](https://github.com/Kim-Ai-gpu/FactorizedAttention)**
+A PyTorch implementation of attention mechanisms derived from the P/S/W framework.
 
-> 🌱 Gained inbound interest from **Cerberus Ventures** (seed-stage deeptech VC), who reached out after discovering the project organically on Reddit.
+## Tech
 
-### [FactorizedAttention](https://github.com/Kim-Ai-gpu/FactorizedAttention)
-PyTorch implementation of Factorized Attention mechanisms, derived from the P/S/W decomposition framework.
+Python, PyTorch, NumPy, JAX, JavaScript, Cloudflare
 
-## Tech Stack
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![JAX](https://img.shields.io/badge/-JAX-A8B9CC?style=flat&logo=google&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Cloudflare](https://img.shields.io/badge/-Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
+## Contact
 
-## Get in Touch
 - Email: dafaafafaf33@gmail.com
-- Twitter / X: https://x.com/salam341353
+- X: [@salam341353](https://x.com/salam341353)
